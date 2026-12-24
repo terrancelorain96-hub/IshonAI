@@ -1,0 +1,9 @@
+{
+  "name": "ishon-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private personal AI assistant for plantation, office and everyday work",
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
