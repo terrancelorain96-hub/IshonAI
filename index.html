@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#10243a"><meta name="description" content="Your private personal AI assistant for work and everyday life.">
+  <link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/style.css">
+  <title>ISHON AI</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">✦</div><div><strong>ISHON AI</strong><small>PERSONAL ASSISTANT</small></div></div>
+      <button class="new-chat" id="newChat">＋ <span>New chat</span></button>
+      <div class="side-label">WORKSPACES</div>
+      <button class="workspace active" data-prompt="Help me with plantation management, tea, rubber and cinnamon estate operations.">🌱 <span>Plantation work</span></button>
+      <button class="workspace" data-prompt="Help me draft a professional official letter or office memo. Ask only for essential missing details.">✉️ <span>Letters & reports</span></button>
+      <button class="workspace" data-prompt="Help me analyse figures, payroll, budgets or production. Show calculations clearly.">▦ <span>Calculations & Excel</span></button>
+      <button class="workspace" data-prompt="Help me with career planning, CVs, interviews and job applications.">▣ <span>Career & CV</span></button>
+      <button class="workspace" data-prompt="Help me research a topic and identify what needs current verification.">⌕ <span>Research</span></button>
+      <button class="workspace" data-prompt="Help me organise personal finances and compare options carefully.">◈ <span>Personal planning</span></button>
+      <div class="side-label extra-label">CREATIVE STUDIO</div>
+      <button class="workspace" data-view="creative">🎬 <span>Movies & videos</span></button>
+      <button class="workspace" data-prompt="Create a detailed image-generation prompt from my idea. Include composition, lighting, style and constraints.">▧ <span>Image prompts</span></button>
+      <button class="workspace" data-prompt="Write a voiceover script and suggest sound design for my project.">♫ <span>Voice & audio</span></button>
+      <button class="workspace" data-prompt="Create a professional presentation outline with slide titles and speaker notes.">▤ <span>Presentations</span></button>
+      <div class="side-bottom"><div class="connection" id="connection"><i></i><span>Checking AI connection…</span></div><small>Your chats stay in this browser.</small></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button><div class="top-title">Your personal workspace</div><button class="icon-btn" id="exportBtn" title="Export chat">⇩</button></header>
+      <section class="creative-view hidden" id="creativeView">
+        <div class="creative-head"><div class="welcome-icon">🎬</div><p class="eyebrow">ISHON AI CREATIVE STUDIO</p><h1>Turn your ideas into<br><em>stories on screen.</em></h1><p class="welcome-copy">Build movie concepts, scripts, storyboards and production-ready prompts for AI video tools.</p></div>
+        <div class="studio-card">
+          <label for="videoIdea">What do you want to create?</label>
+          <textarea id="videoIdea" rows="3" placeholder="Example: A cinematic 30-second advertisement for a premium Ceylon tea estate at sunrise…"></textarea>
+          <div class="studio-grid">
+            <div><label for="videoType">Project type</label><select id="videoType"><option>Short cinematic video</option><option>Movie / short film</option><option>Advertisement</option><option>Social media reel</option><option>Documentary</option><option>Music video</option><option>Training video</option><option>Estate / business promotional film</option></select></div>
+            <div><label for="videoDuration">Duration</label><select id="videoDuration"><option>15 seconds</option><option selected>30 seconds</option><option>60 seconds</option><option>2–3 minutes</option><option>5–10 minutes</option><option>Feature-length concept</option></select></div>
+            <div><label for="videoLook">Visual style</label><select id="videoLook"><option>Cinematic photorealistic</option><option>Natural documentary</option><option>Commercial / luxury</option><option>Animation</option><option>3D animated</option><option>Vintage film</option><option>Social media / energetic</option></select></div>
+            <div><label for="videoFormat">Aspect ratio</label><select id="videoFormat"><option>16:9 landscape</option><option>9:16 vertical</option><option>1:1 square</option><option>4:5 portrait</option></select></div>
+          </div>
+          <label for="videoNotes">Extra details (optional)</label><textarea id="videoNotes" rows="2" placeholder="Characters, location, language, voiceover, camera movement, music, brand…"></textarea>
+          <div class="studio-actions"><button class="primary-btn" id="makeStoryboard">Create script & storyboard</button><button class="secondary-btn" id="makeVideoPrompt">Build video prompt</button></div>
+          <div class="provider-note"><strong>Video rendering connection:</strong> This studio prepares scripts, shot lists and prompts. To render actual video files, connect a supported video-generation provider account/API key. Video providers have separate pricing, limits and availability.</div>
+        </div>
+        <div class="studio-shortcuts">
+          <button class="suggestion" data-prompt="Help me develop a complete short-film concept, logline, characters, three-act story, scene-by-scene screenplay and production plan."><b>🎞</b><span><strong>Build a movie</strong><small>Concept, screenplay and scenes</small></span><span class="arrow">↗</span></button>
+          <button class="suggestion" data-prompt="Create a shot-by-shot storyboard with camera angles, movement, lighting, action and sound for my video idea. Ask me for the idea if I have not provided it."><b>▤</b><span><strong>Storyboard planner</strong><small>Plan every shot</small></span><span class="arrow">↗</span></button>
+        </div>
+      </section>
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="welcome-icon">✦</div><p class="eyebrow">YOUR WORK, MADE EASIER</p>
+          <h1>What can I help you<br><em>get done today?</em></h1>
+          <p class="welcome-copy">Your assistant for plantation operations, office documents, calculations, research and everyday planning.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Draft a professional letter to the Regional Manager about a plantation operational issue."><b>✉</b><span><strong>Draft an official letter</strong><small>Prepare a clear, professional document</small></span><span class="arrow">↗</span></button>
+            <button class="suggestion" data-prompt="Create a practical weekly tea estate field work plan with tasks, responsible persons and monitoring points."><b>🌱</b><span><strong>Plan estate field work</strong><small>Organise tasks and responsibilities</small></span><span class="arrow">↗</span></button>
+            <button class="suggestion" data-prompt="Help me analyse these figures and create a clear calculation table. I will provide the numbers."><b>▦</b><span><strong>Analyse figures</strong><small>Understand costs, wages and production</small></span><span class="arrow">↗</span></button>
+            <button class="suggestion" data-prompt="Help me prepare a concise management report. Ask me what information you need."><b>▤</b><span><strong>Prepare a management report</strong><small>Turn updates into a useful report</small></span><span class="arrow">↗</span></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm"><textarea id="messageInput" rows="1" placeholder="Message ISHON AI…" aria-label="Message ISHON AI"></textarea><button class="send-btn" id="sendBtn" aria-label="Send message">↑</button></form>
+        <div class="composer-note">AI can make mistakes. Check important figures, policies and decisions.</div>
+      </footer>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body></html>
