@@ -1,0 +1,17 @@
+{
+  "name": "ISHON AI Personal Assistant",
+  "short_name": "ISHON AI",
+  "description": "Private AI assistant for work and everyday life",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f9fc",
+  "theme_color": "#10243a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
